@@ -83,7 +83,6 @@ Projekt **RockSolid** je razvit z uporabo **MERN** sklada z dodatnimi orodji in 
 - **Vite** - hitro razvojno okolje za čelni del
 - **Material UI** za oblikovanje komponent
 - **Leaflet** in **React Leaflet Cluster** za prikaz plezališč na zemljevidu in grupiranje markerjev.
-- **Dompurify** za varno prikazovanje HTML vsebine
 - **JWT Decode** za pridobivanje podatkov iz žetonov
 - **Recharts** za prikaz statistik in grafov
 
